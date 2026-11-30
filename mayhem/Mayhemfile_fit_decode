@@ -1,0 +1,10 @@
+project: savantenvs/qdomyos-zwift
+target: fit_decode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fit_decode/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/fuzz_fit_decode
+    libfuzzer: true
+    timeout: 5
